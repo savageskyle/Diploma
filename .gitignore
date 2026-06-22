@@ -1,0 +1,17 @@
+# Virtual environment
+.venv/
+
+# Python bytecode cache
+__pycache__/
+*.pyc
+
+# Claude Code project files (local only, not for GitHub)
+.claude/
+CLAUDE.md
+
+# Dataset (large, not for GitHub)
+images/
+
+# Model checkpoints — keep only the one actually used by simulation.py
+models/*.pth
+!models/base_model_best.pth

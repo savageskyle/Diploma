@@ -1,0 +1,12 @@
+# torch / torchvision НЕ вказані тут навмисно — версія з підтримкою CUDA
+# встановлюється окремою командою залежно від драйвера NVIDIA
+# (перевірити nvidia-smi, команду брати з pytorch.org/get-started/locally)
+
+numpy>=1.26
+opencv-python>=4.9
+pybullet>=3.2.6
+pyttsx3>=2.90
+mediapipe>=0.10
+
+# Потрібен для роботи SAPI5-драйвера pyttsx3 на Windows
+pywin32; sys_platform == "win32"

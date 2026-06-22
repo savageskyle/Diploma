@@ -1,0 +1,38 @@
+{
+  "angry": {
+    "color_rgb": [0.9, 0.15, 0.1],
+    "gesture": "lean_forward_tense",
+    "gesture_description": "Корпус нахилений трохи вперед, руки напружені й прижаті ближче до тіла."
+  },
+  "disgust": {
+    "color_rgb": [0.6, 0.75, 0.1],
+    "gesture": "turn_away_slight",
+    "gesture_description": "Невеликий поворот голови/торсу в сторону, ніби відсторонення."
+  },
+  "fear": {
+    "color_rgb": [0.55, 0.1, 0.75],
+    "gesture": "lean_back_arms_in",
+    "gesture_description": "Корпус відхилений назад, руки наближені до тіла — захисна поза."
+  },
+  "happy": {
+    "color_rgb": [0.15, 0.85, 0.2],
+    "gesture": "arms_up_open",
+    "gesture_description": "Руки піднято й розкрито в сторони, легке підняття корпусу."
+  },
+  "neutral": {
+    "color_rgb": [0.8, 0.8, 0.8],
+    "gesture": "idle_relaxed",
+    "gesture_description": "Стандартна розслаблена поза, без додаткових рухів."
+  },
+  "sad": {
+    "color_rgb": [0.15, 0.3, 0.85],
+    "gesture": "slump_head_down",
+    "gesture_description": "Плечі опущені, корпус трохи зігнутий вперед-вниз."
+  },
+  "surprise": {
+    "color_rgb": [0.95, 0.75, 0.1],
+    "gesture": "arms_out_head_back",
+    "gesture_description": "Руки розведені в сторони, корпус відхилений назад."
+  },
+  "_note": "Точні кути суглобів для кожного gesture визначаються в src/robot_sim.py на основі data/humanoid_joints.json, який генерує src/joint_discovery.py. Тут зафіксовано лише якісний опис і колір."
+}

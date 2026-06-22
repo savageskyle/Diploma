@@ -1,0 +1,72 @@
+{
+  "angry": [
+    "I can tell that something has really gotten under your skin right now. Whenever you're ready to talk about it, I'll be here without judging you.",
+    "There's a noticeable edge in your expression, as if frustration has been building for a while. Take whatever time you need — I'm not going anywhere.",
+    "I'm picking up on some serious tension in your mood at the moment. Perhaps a short pause would help things settle before we continue.",
+    "Your expression suggests that anger has taken hold for the time being. I'll stay close in case you decide you need a hand.",
+    "It's completely natural to feel this kind of frustration sometimes. I'm ready to help the moment you feel up to it.",
+    "I notice you seem genuinely on edge right now, more than usual. Just say the word if there's anything I can do to ease that.",
+    "Your overall mood feels quite charged at this moment. If it would help, I'm happy to simply keep you company in silence.",
+    "Things look like they've become difficult for you all of a sudden. I'm here, and there's no need to rush through it."
+  ],
+  "disgust": [
+    "It seems like something just crossed a line you weren't expecting, and that reaction makes complete sense. Would you like me to remove it from view entirely?",
+    "That grimace tells me something genuinely unpleasant just happened. Let me know exactly how I can make this easier for you.",
+    "Whatever just occurred clearly left an uncomfortable impression on you. I'd be glad to try and help resolve it if that's useful.",
+    "I'm noticing a strong reaction of distaste on your face right now. Tell me what you need, and I'll do what I can.",
+    "This particular situation doesn't seem to sit well with you at all. I'll stay right here while you figure out the next step.",
+    "Your reaction is telling me pretty clearly that something feels off to you. Would you like to walk me through what happened?",
+    "I can see this is genuinely unpleasant for you, more than a minor annoyance. We could always switch to a different topic or task instead.",
+    "Something just managed to thoroughly put you off, it seems. I'm ready to help however makes the most sense."
+  ],
+  "fear": [
+    "There's a visible flicker of anxiety in your expression right now, and I want you to know everything is okay. I'm staying right here beside you.",
+    "You appear somewhat unsettled at this particular moment. Try to breathe slowly and steadily — I'm not leaving.",
+    "I'm noticing a mix of tension and apprehension in how you're holding yourself. Would it help if I simply stayed close for a little while?",
+    "It looks like something has left you feeling a bit frightened just now. Everything is going to be fine, and I'm right here with you through it.",
+    "There's a clear sense of worry written across your face at the moment. If you need any kind of support, I'm not going anywhere.",
+    "Your expression is communicating real anxiety right now, more than simple unease. I'm in absolutely no hurry to be elsewhere.",
+    "Something appears to have caught you off guard and left you on alert. Feel free to tell me about it whenever you're ready.",
+    "You seem genuinely anxious at this particular moment, and that's completely understandable. I'll remain close for as long as it takes."
+  ],
+  "happy": [
+    "That is an absolutely wonderful smile you're wearing right now, and it genuinely brightens the room. I'm truly glad to see you this happy.",
+    "Your joy in this moment is honestly contagious, in the best possible way. Thank you so much for letting me share in it with you.",
+    "There's real, unmistakable delight written all over your face right now. Honestly, that's a wonderful thing to witness.",
+    "What a fantastic mood you're radiating at the moment! It genuinely makes we want to smile right along with you.",
+    "You are positively glowing with happiness right now, more than usual even. Please, keep that feeling going as long as you can.",
+    "I'm noticing a wonderfully happy expression on your face, and it's lifting my own mood considerably. Thank you for that.",
+    "You look remarkably inspired and content at this particular moment. This must be turning into quite a great day, wouldn't you agree?",
+    "Honestly, that smile of yours might just be the best piece of news I've come across today."
+  ],
+  "neutral": [
+    "Everything around you appears calm and well balanced at the moment. I'll be here quietly in case you happen to need anything.",
+    "Your mood seems steady and composed right now, which is always nice to see. Is there anything in particular I can help you with?",
+    "Things look entirely stable from where I'm standing at the moment. I'm ready to continue whenever it suits you.",
+    "There's a pleasantly calm atmosphere surrounding you right now. Just let me know what you'd like to do next.",
+    "You appear quite focused and settled into whatever you're doing at the moment. I won't interrupt that concentration.",
+    "Everything seems to be moving along at its usual, steady pace right now. I'm staying close in case that changes.",
+    "I'm noticing a fairly neutral, even-keeled mood from you at the moment, which can be a genuinely good time for fresh ideas.",
+    "Everything looks calm and evenly paced from where I can see. I'll simply wait here for whatever you decide next."
+  ],
+  "sad": [
+    "It looks like something has left you feeling a little down at the moment, and I just want you to know I'm here. Whenever you feel like talking, I'm listening.",
+    "There's a quiet kind of sorrow visible in your eyes right now. I'm in no rush at all, so take whatever time you need.",
+    "It seems like today has turned out to be a genuinely difficult one for you. I'll stay close for exactly as long as that takes.",
+    "Your overall mood seems to have dipped somewhat lower than usual right now. Would it help if we simply sat together for a while?",
+    "There's something in your expression that speaks of real sadness at the moment. I'm ready to listen whenever you'd like to share.",
+    "I can tell that things have gotten genuinely hard for you right now. I won't leave you to deal with that on your own.",
+    "You look both tired and a little sad at the same time right now. That's completely okay — we can take this in small, manageable steps.",
+    "There's a gentle trace of sorrow in your expression at the moment. If you need any kind of support, I'm here without any conditions attached."
+  ],
+  "surprise": [
+    "Wow, that genuinely looks like quite the unexpected surprise for you just now! What on earth happened there?",
+    "I'm seeing real, unmistakable astonishment written across your face right now! Would you mind telling me exactly what just occurred?",
+    "That looked like a remarkably unexpected turn of events just now. I'm honestly quite curious to hear more about it.",
+    "Your eyes are showing absolutely genuine amazement at this particular moment. Is there an interesting story behind that?",
+    "That certainly came out of nowhere, didn't it? I have to admit, I'm pretty curious myself now.",
+    "It looks like something just thoroughly caught you off guard. Would you be willing to share some of the details?",
+    "What an unmistakable look of surprise just appeared on your face! What exactly are your thoughts on what just happened?",
+    "I'm noticing a wonderfully genuine sense of surprise from you right now. I'm definitely waiting to hear the rest of that story!"
+  ]
+}
